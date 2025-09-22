@@ -1,0 +1,10 @@
+Write a Python function fib(n) that returns the nth Fibonacci number using iteration.
+Write a Python function is_palindrome(s) that ignores non-alphanumerics and case.
+Write a Python function two_sum(nums, target) returning indices of two numbers that add to target.
+Write a Python function merge_sorted(a,b) that merges two sorted lists into one sorted list.
+Write a Python function factorial(n) iteratively; raise ValueError on negatives.
+Write a Python function dedupe(seq) preserving order.
+Write a Python function anagrams(a,b) True/False ignoring case and spaces.
+Write a Python function most_common_word(text) ignoring punctuation, returning (word,count).
+Write a Python function reverse_words(s) without using split().
+Write a Python function primes_upto(n) using sieve of Eratosthenes.

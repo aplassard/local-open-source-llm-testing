@@ -1,0 +1,10 @@
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q3_K_S
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q3_K_M
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q3_K_L
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:IQ4_XS
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q4_K_S
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q4_K_M
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q5_K_S
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q5_K_M
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q6_K
+ollama pull hf.co/mradermacher/gpt-oss-20b-GGUF:Q8_0
